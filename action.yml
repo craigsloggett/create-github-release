@@ -38,7 +38,7 @@ runs:
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
     - name: Configure semantic-release
-      run: ${{ github.action_path }}/src/emit_releaserc.sh
+      run: ${{ github.action_path }}/src/emit-releaserc.sh
       shell: sh
 
     - name: Release
